@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tudo Lanches</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <div class="navegacaobarra">
+            <img src="tudolanche.png" alt="logo">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Voltar ao Cardápio</a></li>
+                </ul>
+            </nav>
+            <h1>Monte ou encomende seu pedido customizado</h1>
+        </div>
+
+    <main class="catalogo">
+        <section class="conteudo">
+            <h1>Fazer Pedido Customizado</h1>
+
+            <div class="form-container">
+                <form id="form-encomenda">
+                    
+                    <div class="campo-grupo">
+                        <label for="nome-cliente">Seu Nome *</label>
+                        <input type="text" id="nome-cliente" placeholder="Ex: João Silva" required>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="telefone-cliente">WhatsApp / Telefone *</label>
+                        <input type="tel" id="telefone-cliente" placeholder="(41) 99999-9999" required>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="lanche-base">Escolha o Lanche ou Porção Base *</label>
+                        <select id="lanche-base" required>
+                            <option value="" data-preco="0">-- Selecione um item --</option>
+                            <optgroup label="Hambúrguers">
+                                <option value="X-Burger" data-preco="23.00">X-Burger - R$ 23,00</option>
+                                <option value="X-Bacon" data-preco="25.00">X-Bacon - R$ 25,00</option>
+                                <option value="X-Tudo" data-preco="28.00">X-Tudo - R$ 28,00</option>
+                            </optgroup>
+                            <optgroup label="Cachorro-Quente">
+                                <option value="Cachorro-Quente Simples" data-preco="22.00">Cachorro-Quente Simples - R$ 22,00</option>
+                                <option value="Cachorro-Quente Recheado" data-preco="28.00">Cachorro-Quente Recheado - R$ 28,00</option>
+                                <option value="Cachorro-Quente Gigante" data-preco="50.00">Cachorro-Quente Gigante - R$ 50,00</option>
+                            </optgroup>
+                            <optgroup label="Porções">
+                                <option value="Porção de Batata" data-preco="20.00">Porção de Batata - R$ 20,00</option>
+                                <option value="Porção Batata com Cheddar e Bacon" data-preco="28.00">Porção Batata com Cheddar e Bacon - R$ 28,00</option>
+                                <option value="Porção de Carne" data-preco="35.00">Porção de Carne - R$ 35,00</option>
+                            </optgroup>
+                        </select>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="quantidade">Quantidade *</label>
+                        <input type="number" id="quantidade" min="1" max="50" value="1" required>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label>Adicionais Extras (cada unidade)</label>
+                        <div class="adicionais-lista">
+                            <label class="adicional-item">
+                                <input type="checkbox" class="check-adicional" value="Bacon Extra" data-preco="4.00">
+                                Bacon (+R$ 4,00)
+                            </label>
+                            <label class="adicional-item">
+                                <input type="checkbox" class="check-adicional" value="Cheddar Cremoso" data-preco="3.50">
+                                Cheddar (+R$ 3,50)
+                            </label>
+                            <label class="adicional-item">
+                                <input type="checkbox" class="check-adicional" value="Hambúrguer Extra" data-preco="6.00">
+                                Carne Extra (+R$ 6,00)
+                            </label>
+                            <label class="adicional-item">
+                                <input type="checkbox" class="check-adicional" value="Ovo" data-preco="2.00">
+                                Ovo (+R$ 2,00)
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="tipo-entrega">Forma de Recebimento *</label>
+                        <select id="tipo-entrega" required>
+                            <option value="Retirada no Balcão">Retirada no Balcão (Grátis)</option>
+                            <option value="Entrega (Delivery)">Entrega / Delivery (+R$ 5,00)</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-grupo" id="grupo-endereco" style="display: none;">
+                        <label for="endereco">Endereço Completo para Entrega *</label>
+                        <input type="text" id="endereco" placeholder="Rua, número, bairro e ponto de referência">
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="observacoes">Observações / Customizações</label>
+                        <textarea id="observacoes" rows="3" placeholder="Ex: Tirar cebola, maionese à parte, ponto da carne..."></textarea>
+                    </div>
+
+                    <div class="resumo-valor">
+                        Total Estimado:
+                        <span id="total-encomenda">R$ 0.00</span>
+                    </div>
+
+                    <button type="submit" class="botao">Confirmar Encomenda</button>
+                    <button type="button" id="btn-limpar" class="botao-cancelar">Limpar Formulário</button>
+                </form>
+
+                <a href="index.html" class="voltar-link">← Voltar para a página principal</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="contato">
+            <p>Faça seu pedido também por telefone: <strong>(41) 99999-9999</strong></p>
+            <a href="https://wa.me" target="_blank" class="link-whatsapp">Pedir pelo WhatsApp</a>
+        </div>
+        <p>© 2026 Tudo Lanches - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="formjs.js"></script>
+</body>
+</html>

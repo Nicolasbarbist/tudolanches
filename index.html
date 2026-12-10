@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tudo Lanches</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+    <div class="navegacaobarra">
+            <img src="tudolanche.png" alt="logo">
+            <nav>
+                <ul>
+                    <li><a href="#burger">Hambúrger</a></li>
+                    <li><a href="#hotdog">Cachorro-Quente</a></li>
+                    <li><a href="#porcoes">Porções</a></li>
+                </ul>
+            </nav>
+            <h1>Uma loja com varios lanches para varios gostos</h1>
+        </div>
+    <section class="catalogo" id="burger">
+        <div class="conteudo">
+            <h1>Hambúrgers</h1> 
+            <div class="fileira">
+                <div class="card">
+                    <img src="https://i.ibb.co/zWhnh2r2/xbb.jpg" alt="x-burger">
+                    <h3>X-Burger</h3>
+                    <span class="preco">R$23.00</span>
+                    <button class="botao">Pedir</button>
+                </div>
+                <div class="card">
+                    <img src="https://i.ibb.co/BHHd1TPn/xba.jpg" alt="x-bacon">
+                    <h3>X-Bacon</h3>
+                    <span class="preco">R$25.00</span>
+                    <button class="botao">Pedir</button>
+                </div>
+                <div class="card">
+                    <img src="https://i.ibb.co/rR8jbtdd/xtu.jpg" alt="x-tudo">
+                    <h3>X-Tudo</h3>
+                    <span class="preco">R$28.00</span>
+                    <button class="botao">Pedir</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="catalogo" id="hotdog">
+        <div class="conteudo">
+            <h1>Cachorro-Quente</h1>
+            <div class="fileira">
+                <div class="card">
+                    <img src="https://i.ibb.co/xKxBccQp/Hot-Dog-Simples-1.webp" alt="Cachorro-Quente Simples">
+                    <h3>Cachorro-Quente Simples</h3>
+                    <span class="preco">R$22.00</span>
+                    <button class="botao">Pedir</button>
+                </div>
+                <div class="card">
+                    <img src="https://i.ibb.co/DfzLHKsy/recheado.png" alt="Cachorro-Quente Recheado">
+                    <h3>Cachorro-Quente Recheado</h3>
+                    <span class="preco">R$28.00</span>
+                    <button class="botao">Pedir</button>    
+                </div>
+                <div class="card">
+                    <img src="https://i.ibb.co/JWFBQZHr/gigante.jpg" alt="Gigante">
+                    <h3>Cachorro-Quente Gigante</h3>
+                    <span class="preco">R$50.00</span>
+                    <button class="botao">Pedir</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="catalogo" id="porcoes">
+        <div class="conteudo">
+            <h1>Porções</h1>
+            <div class="fileira">
+                <div class="card">
+                    <img src="https://i.ibb.co/23nWVrPG/batata.jpg" alt="Porção batata">
+                    <h3>Porção de Batata</h3>
+                    <span class="preco">R$20.00</span>
+                    <button class="botao">Pedir</button>
+                </div>
+                <div class="card">
+                    <img src="https://i.ibb.co/2Db6wLW/batatabaconcheddar.png" alt="Porção Batata com Cheddar e Bacon">
+                    <h3>Porção Batata com Cheddar e Bacon</h3>
+                    <span class="preco">R$28.00</span>
+                    <button class="botao">Pedir</button>
+                </div>
+                <div class="card">
+                    <img src="https://i.ibb.co/x8YLrmSV/carne.png" alt="Porção Carne">
+                    <h3>Porção de Carne</h3>
+                    <span class="preco">R$35.00</span>
+                    <button class="botao">Pedir</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <button class="carrinho">
+        <img src="https://i.ibb.co/bRKQZzN2/126510.png" alt="carrinho">
+        <h4>Carrinho</h4>
+    </button>
+    <button class="encom">
+        <a href="formulario.html">Fazer Pedido Customizado</a>
+    </button>
+</main>
+<!-- Mini Telinha do Carrinho (Modal) -->
+<div id="carrinho" class="tela">
+    <div class="tela-conteudo">
+        <button id="fechar-carrinho" class="fechar-btn">&times;</button>
+        <h2>Seu Carrinho</h2>
+        
+        <div id="itens-do-carrinho">
+
+        </div>
+
+        <div class="total">
+            <span>Total:</span>
+            <span id="valor-total">R$ 0.00</span>
+        </div>
+
+        <button id="finalizar-pedido" class="botao-finalizar">Finalizar Pedido</button>
+        <button id="cancelar-pedido" class="botao-cancelar">Cancelar Pedido</button>
+    </div>
+</div>
+
+<footer>
+    <div class="contato">
+        <p>Faça seu pedido também por telefone: <strong>(41) 99999-9999</strong></p>
+        <a href="https://wa.me" class="link-whatsapp">Pedir pelo WhatsApp</a>
+    </div>
+    <p>&copy; 2026 Tudo Lanches - Todos os direitos reservados.</p>
+</footer>
+ <script src="js.js"></script>
+</body>
+</html>
