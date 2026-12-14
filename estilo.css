@@ -178,33 +178,6 @@ body {
     font-size: 1rem;
 }
 
-.encom {
-    position: fixed;
-    bottom: 100px;
-    right: 30px;
-    background-color: var(--vermelho);
-    border: none;
-    padding: 15px 25px;
-    border-radius: 75px;
-    display: flex;
-    gap: 10px;
-    cursor: pointer;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
-    transition: transform 0.2s;
-}
-
-.encom:hover {
-    transform: scale(1.05);
-}
-
-.encom a {
-    font-size: 1rem;
-    text-decoration: none;
-    color: var(--texto-claro);
-    text-align: center;
-    font-weight: bold;
-}
-
 footer {
     background-color: #1a1a1a;
     color: #999;
