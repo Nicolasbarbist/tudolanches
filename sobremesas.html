@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tudo Lanches - Sobremesas</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+    <header class="navegacaobarra">
+        <img src="fotos/tudolanche.png" alt="Logo Tudo Lanches">
+
+        <div class="barra-menu-horizontal">
+            <nav id="menu-paginas" class="menu-oculto">
+                <ul>
+                    <li><a href="sobremesas.html" class="ativo-pagina">Sobremesas</a></li>
+                    <li><a href="index.html">Lanches</a></li>
+                    <li><a href="bebidas.html">Bebidas</a></li>
+                </ul>
+            </nav>
+
+            <nav id="menu-subcategorias">
+                <ul>
+                    <li><a href="#sorvetes">Sorvetes</a></li>
+                </ul>
+            </nav>
+
+            <button id="btn-alternar-menu" class="btn-seta">⇄ Outras Páginas</button>
+        </div>
+
+         <h1>Uma loja com varios lanches para varios gostos</h1>
+    </header>
+
+
+
+    <main class="catalogo">
+        <section class="conteudo" id="sorvetes">
+            <h1>Sorvetes</h1>
+            <div class="fileira">
+                <div class="card">
+                    <img src="fotos/sundaemorango.png" alt="Milkshake de Chocolate 400ml">
+                    <h3>Sundae De Morango</h3>
+                    <p class="preco">R$ 16.00</p>
+                    <button class="botao">Pedir</button>
+                </div>
+                <div class="card">
+                    <img src="fotos/sundaechocolatwe.png" alt="Milkshake de Morango 400ml">
+                    <h3>Sundae De Chocolate</h3>
+                    <p class="preco">R$ 16.00</p>
+                    <button class="botao">Pedir</button>
+                </div>
+                <div class="card">
+                    <img src="fotos/sundaecaramelo.png" alt="Sundae Caramelo">
+                    <h3>Sundae Caramelo</h3>
+                    <p class="preco">R$ 12.00</p>
+                    <button class="botao">Pedir</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="encom">
+        <a href="encomenda.html">Fazer Pedido Customizado</a>
+    </div>
+
+    <button class="carrinho">
+        <img src="fotos/126510.png" alt="Carrinho">
+        <h4>Carrinho</h4>
+    </button>
+
+    <div class="tela" id="carrinho">
+        <div class="tela-conteudo">
+            <button class="fechar-btn">&times;</button>
+            <h2>Seu Carrinho</h2>
+            <div id="itens-do-carrinho"></div>
+            <div class="total">
+                <span>Total:</span>
+                <span id="valor-total">R$ 0.00</span>
+            </div>
+            <button class="botao-finalizar">Finalizar Pedido</button>
+            <button class="botao-cancelar">Cancelar Pedido</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="contato">
+            <p>Faça seu pedido também por telefone: <strong>(41) 99999-9999</strong></p>
+            <a href="https://wa.me" class="link-whatsapp" target="_blank">Pedir pelo WhatsApp</a>
+        </div>
+        <p>&copy; 2026 Tudo Lanches - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="carrinho.js"></script>
+    <script src="nav.js"></script>
+</body>
+
+</html>
